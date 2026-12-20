@@ -1,0 +1,1 @@
+Repository link, final tag, commit ID, case, version, members, roles, extensions and compilation instructions
