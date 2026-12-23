@@ -1,0 +1,17 @@
+INDIVIDUAL CONTRIBUTION STATEMENT
+
+Name: Nakyeyune Prossy
+Registration number: VU-BBC-2607-2219-DAY
+Group: 33
+Case: 18
+Version: F
+Role: Problem Analyst
+
+What I produced:
+- The Input-Process-Output analysis for Case 18, Version F (design/IPO.txt)Inputs: plan code, number of periods, and whether the last payment was missed.
+Calculation: rate × periods, plus UGX 5,000 once if a payment was missed.
+Rejected: a plan code other than 1 to 3, periods outside 1 to 30, or a yes/no answer other than 1 or 0.
+Your test row (9): plan 2 with 0 periods, so it's rejected because periods must be at least 1.
+
+My main commits (short commit IDs):
+- 7e9bdc9 Add input process output analysis
