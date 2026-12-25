@@ -1,0 +1,23 @@
+ICT1202 COURSEWORK ONE 
+GROUP 33
+CASE18-POWER, WATER AND SOLAR BILLS
+VERSION F
+BOUNDARY CONDITION ANALYSIS
+NAME NAMIGADDE SAIDAT
+REGISTRATION NUMBER VU-BBC-2607-3109-DAY
+Introduction
+   Boundary condition analysis involves identifying and examining values at the limits of acceptable input data which helps to determine whether the billing system handles minimum, maximum and values outside permitted limits.
+Identification of input limits
+    The system should be examined to identify the minimum and maximum acceptable values for power consumption, water consumption, solar usage, billing amounts and payment inputs according to the official Version F requirements.
+Minimum Acceptable Values
+    The analysis should identify the lowest permitted values for each input. Values below the permitted minimum should be rejected or handled according to the specific billing rules.
+Maximum Acceptable Values
+    The analysis should identify the highest permitted values where limits are specified and values exceeding those limits should be checked and handled appropriately.
+Values Immediately Excepted
+    The following values should be examined for specified boundaries for example minimum value, minimum plus one maximum value among others.
+Important Billing and Payment Conditions
+    The analysis should examine boundary conditions involving electricity bills, water bills, solar bills, outstanding balances and any specified billing thresholds.
+Expected Program Behaviour
+    The system should accept valid boundary values, reject invalid values and display appropriate error messages and also calculating bills correctly at specified billing thresholds.
+Conclusion
+    Boundary condition analysis will help you identify errors that may occur when users enter values at or near the permitted limits and it will support the development and testing of a reliable power, water and solar billing system.
