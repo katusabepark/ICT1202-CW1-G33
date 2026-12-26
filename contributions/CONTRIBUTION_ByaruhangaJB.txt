@@ -1,0 +1,42 @@
+INDIVIDUAL CONTRIBUTION STATEMENT
+
+Name:John Baptist Byaruhanga  
+Group: 33  
+Course: ICT 1202 – Programming Fundamentals  
+Case: 18 – Power, Water and Solar Bills  
+Version: F  
+Assigned Role: Coder  
+
+1. Assigned Responsibility
+
+I was assigned the role of Coder for Group 33. My responsibility is to develop the C program for the 
+Pay-as-you-go Solar Billing System based on the approved pseudocode, flowchart and coursework requirements.
+
+2. Planned Coding Contributions
+
+My coding responsibilities include:
+
+- Declaring the required rates and limits as named constants.
+- Writing the C program to collect the required customer information.
+- Implementing input validation to reject invalid entries.
+- Using conditional statements to determine the selected payment plan.
+- Calculating the plan charge, reconnection fee and total amount payable.
+- Producing a clear and accurate payment slip.
+- Compiling, testing and debugging the program.
+
+3. Testing and Verification
+
+I am responsible for testing the program against the ten official test-data rows provided for Case 18, Version F. 
+I will compare the actual program outputs with the expected results and capture the required screenshots as 
+evidence.
+
+4. Individual Learning and Development
+
+Through this assignment, I aim to strengthen my understanding of C programming, particularly constants, variables, 
+input and output, conditional statements, calculations, input validation, compilation and debugging.
+
+5. Evidence of Contribution
+
+My contribution will be evidenced through my source-code work, GitHub commits, testing screenshots and participation in the group's coding activities.
+
+Submitted by: John Baptist Byaruhanga

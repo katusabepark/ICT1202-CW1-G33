@@ -1,0 +1,38 @@
+INDIVIDUAL CONTRIBUTION STATEMENT
+
+ICT1202 COURSEWORK ONE
+
+Name: Katusabe Park
+Registration number: VU-BSF-2607-3214-DAY
+Group: 33
+Cohort: Day
+Case: 18 – Power, Water and Solar Bills
+Version: F
+Role: Group Leader
+
+1. WORK PERSONALLY COMPLETED
+
+- Created and organized the group GitHub repository.
+- Established the coursework folder structure for design, source code, testing and individual contributions.
+- Prepared and updated the group repository README.
+- Removed unrelated personal practice files from the group repository.
+- Allocated responsibilities to group members according to their assigned roles.
+- Organized group meetings and coordinated coursework activities.
+- Guided group members through repository cloning, Git commands, committing and pushing their work.
+- Assisted members in resolving Git configuration and repository synchronization problems.
+- Reviewed and verified the initial IPO analysis submitted by the problem analyst.
+- Monitored individual contributions and coordinated the transition between coursework stages.
+
+2. MAIN COMMIT IDs
+
+3da822e – Set up coursework folder structure.
+
+8aa6c57 – Update Group 33 coursework README.
+
+95b8faa – Remove personal practice files from group repository.
+
+3. PERSONAL TEST ROW
+
+To be completed during the program testing stage.
+
+4. ADDITIONAL CONTRIBUTIONS
