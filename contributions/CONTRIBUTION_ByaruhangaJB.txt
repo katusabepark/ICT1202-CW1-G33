@@ -37,6 +37,7 @@ input and output, conditional statements, calculations, input validation, compil
 
 5. Evidence of Contribution
 
-My contribution will be evidenced through my source-code work, GitHub commits, testing screenshots and participation in the group's coding activities.
+My contribution will be evidenced through my source-code work, GitHub commits, testing screenshots 
+and participation in the group's coding activities.
 
 Submitted by: John Baptist Byaruhanga
