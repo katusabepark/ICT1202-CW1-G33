@@ -1,0 +1,51 @@
+ICT1202 COURSEWORK ONE-GROUP 33
+Case 18 version F-Pay-as-you-go solar
+Pseudocode Writers: MUSOKE YOSAM and JJINGO SAMHU.
+
+START
+    DISPLAY "Pay-As-You-Go Solar Payment"
+    DISPLAY "1 = Daily, 2 = Weekly, 3 = Monthly"
+    PROMPT "Enter plan code: "
+    READ planCode
+    PROMPT "Enter number of periods paid for (1 to 30): "
+    READ periods
+    PROMPT "Missed the last payment? (1 = Yes, 0 = No): "
+    READ missed
+
+    IF planCode is not 1 AND planCode is not 2 AND planCode is not 3 THEN
+        DISPLAY "Rejected: Plan code must be 1, 2 or 3. No slip is printed."
+    ELSE IF periods < 1 OR periods > 30 THEN
+        DISPLAY "Rejected: Number of days, weeks or months paid for must be a whole number from 1 to 30. No slip is printed."
+    ELSE IF missed is not 0 AND missed is not 1 THEN
+        DISPLAY "Rejected: Missed last payment must be 1 for Yes or 0 for No. No slip is printed."
+    ELSE
+        IF planCode = 1 THEN
+            planName = "Daily"
+            rate = 1000
+        ELSE IF planCode = 2 THEN
+            planName = "Weekly"
+            rate = 6500
+        ELSE
+            planName = "Monthly"
+            rate = 25000
+        END IF
+
+        subtotal = rate * periods
+
+        IF missed = 1 THEN
+            reconnectionFee = 5000
+        ELSE
+            reconnectionFee = 0
+        END IF
+
+        total = subtotal + reconnectionFee
+
+        DISPLAY "----- Payment Slip -----"
+        DISPLAY "Plan: ", planName
+        DISPLAY "Periods paid for: ", periods
+        DISPLAY "Rate: UGX ", rate
+        DISPLAY "Subtotal: UGX ", subtotal
+        DISPLAY "Reconnection fee: UGX ", reconnectionFee
+        DISPLAY "Total to pay: UGX ", total
+    END IF
+END
