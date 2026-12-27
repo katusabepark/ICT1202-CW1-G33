@@ -1,43 +1,55 @@
-INDIVIDUAL CONTRIBUTION STATEMENT
+# INDIVIDUAL CONTRIBUTION STATEMENT
 
-Name:John Baptist Byaruhanga  
-Group: 33  
+Name: John Baptist Byaruhanga  
+Group:33  
 Course: ICT 1202 – Programming Fundamentals  
 Case: 18 – Power, Water and Solar Bills  
 Version: F  
-Assigned Role: Coder  
+**Assigned Role:** Coder  
 
 1. Assigned Responsibility
 
-I was assigned the role of Coder for Group 33. My responsibility is to develop the C program for the 
-Pay-as-you-go Solar Billing System based on the approved pseudocode, flowchart and coursework requirements.
+I was assigned the role of Coder for Group 33. My responsibility was to develop the C program for the Pay-As-You-Go Solar Billing System using the group's approved pseudocode and coursework requirements.
 
-2. Planned Coding Contributions
+2. Work Completed and Individual Contribution
 
-My coding responsibilities include:
+I contributed to developing the `solar_billing.c` program. My specific coding contributions include:
 
-- Declaring the required rates and limits as named constants.
-- Writing the C program to collect the required customer information.
-- Implementing input validation to reject invalid entries.
-- Using conditional statements to determine the selected payment plan.
-- Calculating the plan charge, reconnection fee and total amount payable.
-- Producing a clear and accurate payment slip.
-- Compiling, testing and debugging the program.
+- Declaring the program constants for daily, weekly and monthly payment rates, the reconnection fee and the allowed payment periods.
+- Writing the program instructions to display the payment options and collect customer information, including the plan code, number of periods and missed-payment response.
+- Implementing input validation using `if` and `else if` statements to reject invalid plan codes, payment periods and missed-payment responses.
+- Using conditional statements to identify the selected payment plan and assign the correct rate.
+- Implementing calculations for the payment subtotal, reconnection fee and total amount payable.
+- Formatting and displaying the customer's payment information in a clear payment slip.
+- Adding my identification to the payment-options section of the source code using the comment `BYARUHANGA JOHN BAPTIST`.
 
-3. Testing and Verification
+3. Compilation and Testing
 
-I am responsible for testing the program against the ten official test-data rows provided for Case 18, Version F. 
-I will compare the actual program outputs with the expected results and capture the required screenshots as 
-evidence.
+I compiled and executed the C program using the Mac terminal and the Clang compiler.
 
-4. Individual Learning and Development
+I tested the program using different input values to check whether it correctly selected payment plans, calculated charges and rejected invalid entries.
 
-Through this assignment, I aim to strengthen my understanding of C programming, particularly constants, variables, 
-input and output, conditional statements, calculations, input validation, compilation and debugging.
+For example, I tested the Daily plan with one payment period and no missed payment. The program correctly calculated a subtotal of UGX 1,000, a reconnection fee of UGX 0 and a total payment of UGX 1,000.
+
+I also tested other combinations, including Weekly and Monthly plans, to check the accuracy of the calculations and payment slip.
+
+Further testing against all ten official test-data rows remains part of the verification process.
+
+### 4. Individual Learning and Development
+
+Through this assignment, I have gained practical experience in C programming. I have improved my understanding of constants, variables, `printf()`, `scanf()`, conditional statements, arithmetic operations, input validation, compilation and debugging.
+
+I have also learned how to translate pseudocode into a working C program and test the program using different input values.
 
 5. Evidence of Contribution
 
-My contribution will be evidenced through my source-code work, GitHub commits, testing screenshots 
-and participation in the group's coding activities.
+My individual contribution is demonstrated through:
 
-Submitted by: John Baptist Byaruhanga
+- The source code developed in `src/solar_billing.c`.
+- My coding comments and identification in the source file.
+- Successful compilation and execution of the program.
+- Terminal outputs showing the program's calculations and validation results.
+- Testing and further improvements to the billing program.
+
+Submitted by: John Baptist Byaruhanga  
+Group:33
