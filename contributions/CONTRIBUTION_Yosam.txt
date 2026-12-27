@@ -1,0 +1,4 @@
+CONTRIBUTION STATEMENT - MUSOKE YOSAM
+
+I, Musoke Yosam, contributed to Group 33 by co-writing the pseudocode for Case 18 Version F - Pay-as-you-go Solar with Jjingo Samhu. 
+I helped design the input, validation, calculation, and output steps, and checked the logic with test values before it was committed to GitHub.

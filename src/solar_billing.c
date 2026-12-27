@@ -3,7 +3,11 @@
 
 int main() {
 
+<<<<<<< HEAD
     // Program constants - OMUGE TIMOTHY MUGENYI
+=======
+    // Program constants - OMUGE MUGENYI
+>>>>>>> eebca26c6cba0ce325f7fd7685e84ce7fa9286c7
     const int DAILY_RATE = 1000;
     const int WEEKLY_RATE = 6500;
     const int MONTHLY_RATE = 25000;
@@ -24,7 +28,11 @@ int main() {
 
     char planName[20];
 
+<<<<<<< HEAD
     // Display payment options - BYARUHANGA JB
+=======
+    // Display payment options - BYARUHANGA JOHN BAPTIST
+>>>>>>> eebca26c6cba0ce325f7fd7685e84ce7fa9286c7
     printf("PAY-AS-YOU-GO SOLAR PAYMENT\n");
     printf("1 = Daily, 2 = Weekly, 3 = Monthly\n");
 
@@ -78,7 +86,11 @@ int main() {
         // Calculate total payment
         total = subtotal + reconnectionFee;
 
+<<<<<<< HEAD
         // Display payment slip -ASHABAHEBWA NICHOLAS
+=======
+        // Display payment slip - NICHOLAS
+>>>>>>> eebca26c6cba0ce325f7fd7685e84ce7fa9286c7
         printf("\n******** PAYMENT SLIP ********\n");
         printf("Plan: %s\n", planName);
         printf("Periods paid for: %d\n", periods); 

@@ -1,0 +1,29 @@
+INDIVIDUAL CONTRIBUTION STATEMENT
+
+Name: Agaba Douglas
+Registration number: VU-BSF-2607-4319-DAY
+Group: 33
+Course: ICT1202
+Case: 18 – Power, Water and Solar Bills
+Version: F
+Assigned role: Flowchart designer
+
+WORK COMPLETED
+- Reviewed the IPO analysis and agreed pseudocode in the design folder.
+- Designed an editable flowchart for the pay-as-you-go solar billing program.
+- Included whole-number and range checks, rejection paths, plan rates,
+  reconnection fees, total calculation and receipt output.
+- Marked the receipt reference, date/time and summary as proposed extensions
+  approved by the contributor for inclusion; group confirmation is not recorded.
+
+FILES PRODUCED
+- design/flowchart.drawio
+- design/flowchart.png
+
+INDIVIDUAL TEST ROW
+Assigned row: Not provided.
+Result: Not yet tested. The C program and official test data must be available
+before recording an actual result.
+
+COMMIT IDs
+Flowchart commit: 9f15af5

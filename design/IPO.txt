@@ -1,0 +1,55 @@
+ICT1202 COURSEWORK ONE
+GROUP 33
+CASE 18: POWER, WATER AND SOLAR BILLS
+VERSION F
+
+INPUT-PROCESS-OUTPUT ANALYSIS
+
+Name: Nakyeyune Prossy
+Registration number: VU-BBC-2607-2219-DAY
+Role: Problem Analyst
+
+1. INPUT (asked in this order, all whole numbers)
+a) Plan code: 1 = daily, 2 = weekly, 3 = monthly
+b) Number of days, weeks or months paid for: 1 to 30
+c) Missed the last payment: 1 = yes, 0 = no
+
+2. PROCESS
+Constants: DAILY_RATE = 1000, WEEKLY_RATE = 6500, MONTHLY_RATE = 25000,
+RECONNECTION_FEE = 5000, MIN_PERIODS = 1, MAX_PERIODS = 30
+
+a) Check each input. If it is invalid, name the wrong input and end
+   without calculating.
+b) Select the rate from the plan code:
+   1 = DAILY_RATE, 2 = WEEKLY_RATE, 3 = MONTHLY_RATE
+c) Plan charge = rate x number of periods
+d) If missed last payment = 1, reconnection fee = RECONNECTION_FEE,
+   otherwise reconnection fee = 0
+e) Total to pay = plan charge + reconnection fee
+
+Invalid inputs to reject:
+- Plan code other than 1, 2 or 3
+- Number of periods below 1 or above 30
+- Missed payment answer other than 1 or 0
+- Anything that is not a whole number, such as letters or 2.5
+
+3. OUTPUT
+- Program name, client business name and group number (at the start)
+- Plan chosen and number of periods paid for
+- Plan charge (UGX)
+- Reconnection fee (UGX)
+- Total to pay (UGX)
+- For invalid input: a message naming the wrong input, and no slip
+
+4. EXTENSIONS
+Inputs: none from the user.
+Process: create a receipt number, read the computer date and time, and
+build a summary line from the plan, periods and reconnection fee.
+Outputs:
+1. Receipt number: gives each payment a reference, so the landlord can
+   trace it if a tenant disputes it.
+2. Date and time of payment: shows when the tenant paid.
+3. Summary line (for example: Weekly plan, 4 weeks, reconnection fee
+   included): lets the tenant check the bill at a glance.
+These are proposed extensions, to be confirmed by the group. They need no
+extra input, so the official test rows still work.
