@@ -24,7 +24,7 @@ int main() {
 
     char planName[20];
 
-    // Display payment options - BYARUHANGA JB
+    // Display payment options - BYARUHANGA JOHN BAPTIST
     printf("PAY-AS-YOU-GO SOLAR PAYMENT\n");
     printf("1 = Daily, 2 = Weekly, 3 = Monthly\n");
 
