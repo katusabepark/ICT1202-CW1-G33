@@ -4,7 +4,7 @@ CASE 18: POWER, WATER AND SOLAR BILLS
 VERSION F
 
 INPUT-PROCESS-OUTPUT ANALYSIS
-
+Client Business Name: BrightLife Energy Uganda
 Name: Nakyeyune Prossy
 Registration number: VU-BBC-2607-2219-DAY
 Role: Problem Analyst
