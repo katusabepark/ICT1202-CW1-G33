@@ -1,0 +1,33 @@
+INDIVIDUAL CONTRIBUTION STATEMENT
+
+Name: Omuge Timothy Mugenyi  
+Group:33  
+Course: ICT 1202 – Programming Fundamentals  
+Case: 18 – Power, Water and Solar Bills  
+Version: F   
+Assigned Role:Coder  
+
+1. Assigned Responsibility
+
+I was assigned the role of Coder for Group 33. I was responsible for inputing the constant variables in the code
+
+2. Individual role
+I contributed to the editing of the errors in the code and the inputing of the constant variables in the 'solar_billing.c' program
+  I was also allocated the corders to their respective parts in which to input as seen in the 'solar_billing.c' program. The names are shown where the contributor worked upon.
+
+3.commit id
+d7f1fc9 - added the contributors places of contribution
+ 
+4. Testing
+I used dev c++ to compile and test the finished code; 
+I tested the program using different input values to check whether it correctly selected payment plans, 
+calculated charges and rejected invalid entries.
+
+For example, I tested the Daily plan with one payment period and no missed payment. The program correctly 
+calculated a subtotal of UGX 1,000, a reconnection fee of UGX 0 and a total payment of UGX 1,000.
+
+I also tested other combinations, including Weekly and Monthly plans, to check the accuracy of the 
+calculations and payment slip.
+
+Submitted by: Omuge Timothy Mugenyi 
+Group:33

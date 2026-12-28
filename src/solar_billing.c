@@ -33,7 +33,7 @@ int readWholeNumber(int *number) {
 
 int main() {
 
-    // OMUGE MUGENYI
+    // Program constants - OMUGE MUGENYI
     const int DAILY_RATE = 1000;
     const int WEEKLY_RATE = 6500;
     const int MONTHLY_RATE = 25000;
@@ -53,22 +53,9 @@ int main() {
     int total;
 
     char planName[20];
-    char periodUnit[10];
 
-   
-    int receiptNumber = 1;
-    time_t currentTime;
-    struct tm *localTime;
-    char dateTime[50];
-    char summary[100];
-
-    // BYARUHANGA JOHN BAPTIST
-    printf("====================================\n");
-    printf("       PAY-AS-YOU-GO SOLAR BILLING\n");
-    printf("       Client: BrightLife Energy Uganda\n");
-    printf("       Group: 33\n");
-    printf("====================================\n");
-
+    // Display payment options - BYARUHANGA JOHN BAPTIST
+    printf("PAY-AS-YOU-GO SOLAR PAYMENT\n");
     printf("1 = Daily, 2 = Weekly, 3 = Monthly\n");
 
     
@@ -135,26 +122,7 @@ int main() {
 
         total = subtotal + reconnectionFee;
 
-
-        time(&currentTime);
-        localTime = localtime(&currentTime);
-
-        strftime(dateTime, sizeof(dateTime),
-                 "%d/%m/%Y %I:%M %p", localTime);
-
-
-        if (missed == 1) {
-            sprintf(summary,
-                    "%s plan, %d %s, reconnection fee included.",
-                    planName, periods, periodUnit);
-        }
-        else {
-            sprintf(summary,
-                    "%s plan, %d %s, no reconnection fee.",
-                    planName, periods, periodUnit);
-        }
-
-        // NICHOLAS
+        // Display payment slip - NICHOLAS
         printf("\n******** PAYMENT SLIP ********\n");
         printf("Client: BrightLife Energy Uganda\n");
         printf("Group: 33\n");
