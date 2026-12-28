@@ -1,13 +1,39 @@
 
 #include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <time.h>
+
+
+int readWholeNumber(int *number) {
+
+    char input[100];
+    char *end;
+
+    if (fgets(input, sizeof(input), stdin) == NULL) {
+        return 0;
+    }
+
+    long value = strtol(input, &end, 10);
+
+   
+    while (*end == ' ' || *end == '\t' ||
+           *end == '\n' || *end == '\r') {
+        end++;
+    }
+
+    
+    if (end == input || *end != '\0') {
+        return 0;
+    }
+
+    *number = (int)value;
+    return 1;
+}
 
 int main() {
 
-<<<<<<< HEAD
-    // Program constants - OMUGE TIMOTHY MUGENYI
-=======
     // Program constants - OMUGE MUGENYI
->>>>>>> eebca26c6cba0ce325f7fd7685e84ce7fa9286c7
     const int DAILY_RATE = 1000;
     const int WEEKLY_RATE = 6500;
     const int MONTHLY_RATE = 25000;
@@ -16,7 +42,7 @@ int main() {
     const int MIN_PERIODS = 1;
     const int MAX_PERIODS = 30;
 
-    // Variables
+   
     int planCode;
     int periods;
     int missed;
@@ -28,54 +54,65 @@ int main() {
 
     char planName[20];
 
-<<<<<<< HEAD
-    // Display payment options - BYARUHANGA JB
-=======
     // Display payment options - BYARUHANGA JOHN BAPTIST
->>>>>>> eebca26c6cba0ce325f7fd7685e84ce7fa9286c7
     printf("PAY-AS-YOU-GO SOLAR PAYMENT\n");
     printf("1 = Daily, 2 = Weekly, 3 = Monthly\n");
 
-    // Collect inputs
+    
     printf("Enter plan code: ");
-    scanf("%d", &planCode);
+
+    if (!readWholeNumber(&planCode)) {
+        printf("Rejected: Plan code must be a whole number. No slip is printed.\n");
+        return 0;
+    }
+
 
     printf("Enter number of periods paid for (1 to 30): ");
-    scanf("%d", &periods);
 
+    if (!readWholeNumber(&periods)) {
+        printf("Rejected: Number of periods must be a whole number. No slip is printed.\n");
+        return 0;
+    }
+
+   
     printf("Missed the last payment? (1 = Yes, 0 = No): ");
-    scanf("%d", &missed);
 
-    // Validate inputs
+    if (!readWholeNumber(&missed)) {
+        printf("Rejected: Missed payment answer must be a whole number. No slip is printed.\n");
+        return 0;
+    }
+
+    
     if (planCode != 1 && planCode != 2 && planCode != 3) {
         printf("Rejected: Plan code must be 1, 2 or 3. No slip is printed.\n");
     }
     else if (periods < MIN_PERIODS || periods > MAX_PERIODS) {
-        printf("Rejected: Number of days, weeks or months paid for must be a whole number from 1 to 30. No slip is printed.\n");
+        printf("Rejected: Number of days, weeks or months paid for must be from 1 to 30. No slip is printed.\n");
     }
     else if (missed != 0 && missed != 1) {
         printf("Rejected: Missed last payment must be 1 for Yes or 0 for No. No slip is printed.\n");
     }
     else {
 
-        // Select payment plan and rate
+     
         if (planCode == 1) {
             rate = DAILY_RATE;
-            sprintf(planName, "Daily");
+            strcpy(planName, "Daily");
+            strcpy(periodUnit, "days");
         }
         else if (planCode == 2) {
             rate = WEEKLY_RATE;
-            sprintf(planName, "Weekly");
+            strcpy(planName, "Weekly");
+            strcpy(periodUnit, "weeks");
         }
         else {
             rate = MONTHLY_RATE;
-            sprintf(planName, "Monthly");
+            strcpy(planName, "Monthly");
+            strcpy(periodUnit, "months");
         }
 
-        // Calculate subtotal
         subtotal = rate * periods;
 
-        // Calculate reconnection fee
         if (missed == 1) {
             reconnectionFee = RECONNECTION_FEE;
         }
@@ -83,21 +120,22 @@ int main() {
             reconnectionFee = 0;
         }
 
-        // Calculate total payment
         total = subtotal + reconnectionFee;
 
-<<<<<<< HEAD
-        // Display payment slip -ASHABAHEBWA NICHOLAS
-=======
         // Display payment slip - NICHOLAS
->>>>>>> eebca26c6cba0ce325f7fd7685e84ce7fa9286c7
         printf("\n******** PAYMENT SLIP ********\n");
+        printf("Client: BrightLife Energy Uganda\n");
+        printf("Group: 33\n");
+        printf("Receipt Number: BLU-%04d\n", receiptNumber);
+        printf("Date and Time: %s\n", dateTime);
         printf("Plan: %s\n", planName);
-        printf("Periods paid for: %d\n", periods); 
+        printf("Periods paid for: %d\n", periods);
+        printf("Summary: %s\n", summary);
         printf("Rate: UGX %d\n", rate);
         printf("Subtotal: UGX %d\n", subtotal);
         printf("Reconnection fee: UGX %d\n", reconnectionFee);
         printf("Total to pay: UGX %d\n", total);
+        printf("******************************\n");
     }
 
     return 0;
