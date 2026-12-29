@@ -3,8 +3,10 @@
 #include <stdlib.h>
 #include <string.h>
 #include <time.h>
+#include <errno.h>
+#include <limits.h>
 
-
+// Function to read and validate whole-number input
 int readWholeNumber(int *number) {
 
     char input[100];
@@ -14,16 +16,18 @@ int readWholeNumber(int *number) {
         return 0;
     }
 
+    errno = 0;
     long value = strtol(input, &end, 10);
 
-   
+    // Skip spaces after the number
     while (*end == ' ' || *end == '\t' ||
            *end == '\n' || *end == '\r') {
         end++;
     }
 
-    
-    if (end == input || *end != '\0') {
+    // Reject invalid characters and numbers outside int range
+    if (end == input || *end != '\0' ||
+        errno == ERANGE || value < INT_MIN || value > INT_MAX) {
         return 0;
     }
 
@@ -42,7 +46,7 @@ int main() {
     const int MIN_PERIODS = 1;
     const int MAX_PERIODS = 30;
 
-   
+    // Variables
     int planCode;
     int periods;
     int missed;
@@ -53,12 +57,25 @@ int main() {
     int total;
 
     char planName[20];
+    char periodUnit[10];
 
-    // Display payment options - BYARUHANGA JOHN BAPTIST
-    printf("PAY-AS-YOU-GO SOLAR PAYMENT\n");
+    // Receipt, date and time variables
+    int receiptNumber = 1;
+    time_t currentTime;
+    struct tm *localTime;
+    char dateTime[50];
+    char summary[100];
+
+    // Display program information - BYARUHANGA JOHN BAPTIST
+    printf("====================================\n");
+    printf("       PAY-AS-YOU-GO SOLAR BILLING\n");
+    printf("       Client: BrightLife Energy Uganda\n");
+    printf("       Group: 33\n");
+    printf("====================================\n");
+
     printf("1 = Daily, 2 = Weekly, 3 = Monthly\n");
 
-    
+    // Collect and validate plan code
     printf("Enter plan code: ");
 
     if (!readWholeNumber(&planCode)) {
@@ -66,7 +83,7 @@ int main() {
         return 0;
     }
 
-
+    // Collect and validate payment periods
     printf("Enter number of periods paid for (1 to 30): ");
 
     if (!readWholeNumber(&periods)) {
@@ -74,7 +91,7 @@ int main() {
         return 0;
     }
 
-   
+    // Collect and validate missed payment response
     printf("Missed the last payment? (1 = Yes, 0 = No): ");
 
     if (!readWholeNumber(&missed)) {
@@ -82,7 +99,7 @@ int main() {
         return 0;
     }
 
-    
+    // Validate input values
     if (planCode != 1 && planCode != 2 && planCode != 3) {
         printf("Rejected: Plan code must be 1, 2 or 3. No slip is printed.\n");
     }
@@ -94,7 +111,7 @@ int main() {
     }
     else {
 
-     
+        // Select payment plan and rate
         if (planCode == 1) {
             rate = DAILY_RATE;
             strcpy(planName, "Daily");
@@ -111,8 +128,10 @@ int main() {
             strcpy(periodUnit, "months");
         }
 
+        // Calculate plan charge
         subtotal = rate * periods;
 
+        // Calculate reconnection fee
         if (missed == 1) {
             reconnectionFee = RECONNECTION_FEE;
         }
@@ -120,7 +139,32 @@ int main() {
             reconnectionFee = 0;
         }
 
+        // Calculate total payment
         total = subtotal + reconnectionFee;
+
+        // Get computer date and time
+        time(&currentTime);
+        localTime = localtime(&currentTime);
+
+        if (localTime == NULL) {
+            printf("Unable to read computer date and time.\n");
+            return 1;
+        }
+
+        strftime(dateTime, sizeof(dateTime),
+                 "%d/%m/%Y %I:%M %p", localTime);
+
+        // Create payment summary
+        if (missed == 1) {
+            snprintf(summary, sizeof(summary),
+                     "%s plan, %d %s, reconnection fee included.",
+                     planName, periods, periodUnit);
+        }
+        else {
+            snprintf(summary, sizeof(summary),
+                     "%s plan, %d %s, no reconnection fee.",
+                     planName, periods, periodUnit);
+        }
 
         // Display payment slip - NICHOLAS
         printf("\n******** PAYMENT SLIP ********\n");
