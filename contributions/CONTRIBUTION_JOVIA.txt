@@ -1,0 +1,47 @@
+ICT1202 – COURSEWORK ONE
+INDIVIDUAL CONTRIBUTION STATEMENT
+
+Name: NAKYEYUNE JOVIA 
+Registration Number: VU-BIT-2607-4465-DAY
+GitHub Username: jovianakyeyune5-oss
+Group: 33
+Case: 18 – Power, Water and Solar Bills
+Version: F
+Role: Tester and Documenter
+
+1. INDIVIDUAL CONTRIBUTION
+
+My responsibility was to test the solar billing program and document the results as evidence of program execution.
+
+2. WORK COMPLETED
+
+- Tested the program using the ten group test rows (Row 0 to Row 9).
+- Captured screenshots of the program outputs.
+- Named and organized the test screenshots in the tests folder.
+- Completed my individual test using Row 5, corresponding to the last digit of my personal number.
+- Committed and pushed the testing evidence to the group GitHub repository using my personal GitHub account.
+
+3. FILES PRODUCED
+
+- tests/row0.png
+- tests/row1.png
+- tests/row2.png
+- tests/row3.png
+- tests/row4.png
+- tests/row5.png
+- tests/row6.png
+- tests/row7.png
+- tests/row8.png
+- tests/row9.png
+- tests/row5_NAKYEYUNE-JOVIA.png
+
+4. COMMIT EVIDENCE
+
+Commit ID: 954366a
+
+Commit message:
+Add group testing screenshots and Jovia personal test
+
+5. CONCLUSION
+
+Through my assigned role, I contributed to the testing and documentation of the solar billing program and provided evidence of its execution using the assigned test inputs.
