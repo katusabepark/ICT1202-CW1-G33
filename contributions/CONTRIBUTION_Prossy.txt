@@ -15,3 +15,5 @@ Your test row (9): plan 2 with 0 periods, so it's rejected because periods must 
 
 My main commits (short commit IDs):
 - 7e9bdc9 Add input process output analysis
+
+- 92fb9d0 Add Prossy row 9 test screenshot
