@@ -1,0 +1,31 @@
+INDIVIDUAL CONTRIBUTION STATEMENT
+ICT1202 COURSEWORK ONE
+
+Name: Otim Eric
+Registration number: VU-BIT-2607-2036-DAY
+Group: 33
+Cohort: Day
+Case: 18 - Power, Water and Solar Bills
+Version: F
+Role: Tester
+
+1. ASSIGNED RESPONSIBILITY
+To test the pay-as-you-go solar billing program and record the results.
+
+2. WORK COMPLETED
+I ran test row 6 on the program in the Programiz online C compiler on
+30/12/2026. It checks the total for a daily plan with no missed payment.
+
+3. TEST ROW 6
+Input:
+  Plan code: 1 (Daily)
+  Periods paid for: 7
+  Missed last payment: 0 (No)
+Expected result:
+  7 x UGX 1000 = UGX 7000, no reconnection fee. Total to pay: UGX 7000.
+Actual result:
+  Subtotal UGX 7000, reconnection fee UGX 0, total to pay UGX 7000.
+Result: PASS
+
+4. SCREENSHOT
+tests/row6_OTIM ERIC.png
