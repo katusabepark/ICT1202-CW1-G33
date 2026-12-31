@@ -64,6 +64,10 @@ GROUP MEMBERS AND ROLES
     Registration Number: VU-BIT-2607-4465-DAY
     Role: Tester and Documenter
 
+11. OTIM ERIC
+    Registration Number: VU-BIT-2607-2036-DAY
+    Role: Tester and Documenter
+
 PROGRAM EXTENSIONS
 
 Proposed extensions, pending implementation and testing:
