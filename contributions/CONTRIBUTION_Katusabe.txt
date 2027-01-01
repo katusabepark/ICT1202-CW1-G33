@@ -1,38 +1,93 @@
 INDIVIDUAL CONTRIBUTION STATEMENT
 
-ICT1202 COURSEWORK ONE
+ICT1202 – PROGRAMMING FUNDAMENTALS
+COURSEWORK ONE
 
 Name: Katusabe Park
-Registration number: VU-BSF-2607-3214-DAY
+Registration Number: VU-BSF-2607-3214-DAY
+GitHub Username: katusabepark
 Group: 33
 Cohort: Day
 Case: 18 – Power, Water and Solar Bills
 Version: F
-Role: Group Leader
+Role: Group Leader and Repository Manager
 
-1. WORK PERSONALLY COMPLETED
+1. ASSIGNED RESPONSIBILITIES
 
-- Created and organized the group GitHub repository.
-- Established the coursework folder structure for design, source code, testing and individual contributions.
-- Prepared and updated the group repository README.
-- Removed unrelated personal practice files from the group repository.
+My responsibility as group leader was to coordinate the coursework activities, allocate responsibilities, manage the group GitHub repository, monitor individual contributions and oversee the preparation of the coursework for final submission.
+
+2. WORK PERSONALLY COMPLETED
+
+- Created and managed the Group 33 GitHub repository.
+- Established and organized the repository folder structure for design, source code, testing and individual contribution statements.
 - Allocated responsibilities to group members according to their assigned roles.
 - Organized group meetings and coordinated coursework activities.
-- Guided group members through repository cloning, Git commands, committing and pushing their work.
-- Assisted members in resolving Git configuration and repository synchronization problems.
-- Reviewed and verified the initial IPO analysis submitted by the problem analyst.
-- Monitored individual contributions and coordinated the transition between coursework stages.
+- Established internal targets and monitored members' progress.
+- Prepared and updated the group README documentation.
+- Removed unrelated personal practice files from the group repository.
+- Guided members through Git installation, GitHub account configuration, repository cloning, committing, pulling and pushing files.
+- Assisted members in resolving Git authentication, repository synchronization and file naming problems.
+- Reviewed the initial Input-Process-Output analysis submitted by the problem analyst.
+- Coordinated the transition between problem analysis, pseudocode development, flowchart design, coding and testing.
+- Coordinated discussions concerning program extensions and coursework requirements.
+- Clarified the difference between group testing responsibilities and individual test requirements.
+- Assisted members in organizing their testing evidence and contribution statements.
+- Guided the tester and documenter in organizing the ten group test screenshots and uploading them using her own GitHub account.
+- Resolved a README merge conflict while preserving the latest group work and existing contribution history.
+- Completed my assigned individual test using Row 4 and uploaded the screenshot to the group repository.
+- Monitored the completion of group activities in preparation for final submission.
 
-2. MAIN COMMIT IDs
+3. FILES PERSONALLY CONTRIBUTED OR MANAGED
+
+- README.txt
+- README.md
+- contributions/CONTRIBUTION_Katusabe.txt
+- tests/row4_katusabea_park.png
+- Initial group repository folder structure.
+
+4. INDIVIDUAL TEST
+
+Assigned test row: Row 4
+
+The assigned row corresponds to the last digit of my personal number, which is 4.
+
+I compiled and executed the solar billing program using my assigned test inputs, captured a screenshot of the program output and uploaded the evidence to the group GitHub repository.
+
+Screenshot: tests/row4_katusabea_park.png
+
+Test evidence commit: 3bf6657
+
+5. MAIN COMMIT IDs
 
 3da822e – Set up coursework folder structure.
 
 8aa6c57 – Update Group 33 coursework README.
 
-95b8faa – Remove personal practice files from group repository.
+95b8faa – Remove personal practice files from the group repository.
 
-3. PERSONAL TEST ROW
+05b3815 – Update coursework README.
 
-To be completed during the program testing stage.
+7fdbc0a – Merge latest group work and retain README.txt.
 
-4. ADDITIONAL CONTRIBUTIONS
+3bf6657 – Add Katusabe Park personal Row 4 test screenshot.
+
+6. KNOWLEDGE AND SKILLS ACQUIRED
+
+Through this coursework, I developed practical skills in:
+
+- Team leadership and project coordination.
+- Git and GitHub repository management.
+- Collaborative software development.
+- Version control and merge conflict resolution.
+- Program testing and documentation.
+- Technical communication and problem-solving.
+- Understanding the relationship between problem analysis, pseudocode, flowcharts, source code and testing.
+
+7. CONCLUSION
+
+As the Group 33 leader, I contributed to the organization, coordination, repository management, documentation and testing of the coursework. I supported group members in completing their assigned responsibilities while respecting individual ownership of their work.
+
+My contributions helped maintain an organized development process and prepare the group coursework for final submission.
+
+Submitted by: Katusabe Park
+Group: 33
