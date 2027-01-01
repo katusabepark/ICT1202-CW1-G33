@@ -166,7 +166,7 @@ int main() {
                      planName, periods, periodUnit);
         }
 
-        // Display payment slip - NICHOLAS
+        // Display payment slip - OMUGE MUGENYI
         printf("\n******** PAYMENT SLIP ********\n");
         printf("Client: BrightLife Energy Uganda\n");
         printf("Group: 33\n");
